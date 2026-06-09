@@ -1,0 +1,4 @@
+scheme_a,scheme_b,active_a,inactive_a,active_b,inactive_b,odds_ratio,p_value
+fd5,fd9,52,8,55,5,0.5909090909090909,0.5584950739025318
+fd5,spectral,52,8,11,49,28.954545454545453,2.1781403421671892e-14
+fd9,spectral,55,5,11,49,49.0,7.171660759276955e-17

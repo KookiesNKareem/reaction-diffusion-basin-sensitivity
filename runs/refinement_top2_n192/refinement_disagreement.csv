@@ -1,0 +1,11 @@
+n,domain_size,feed,kill,seed,unique_classes,activity_spread,schemes,classes
+192,96.0,0.022,0.060625,0,2,0.07320057660266951,"fd5,fd9,spectral","spot_like,spot_like,homogeneous"
+192,96.0,0.022,0.060625,1,2,0.06597727981932433,"fd5,fd9,spectral","spot_like,spot_like,homogeneous"
+192,96.0,0.022,0.060625,2,1,1.1966106953714712e-51,"fd5,fd9,spectral","homogeneous,homogeneous,homogeneous"
+192,96.0,0.022,0.060625,3,2,0.06992552407148697,"fd5,fd9,spectral","spot_like,spot_like,homogeneous"
+192,96.0,0.022,0.060625,4,2,0.07366268658619116,"fd5,fd9,spectral","spot_like,spot_like,homogeneous"
+192,96.0,0.047,0.066875,0,1,5.682514443608179e-130,"fd5,fd9,spectral","homogeneous,homogeneous,homogeneous"
+192,96.0,0.047,0.066875,1,1,2.3301172608522006e-129,"fd5,fd9,spectral","homogeneous,homogeneous,homogeneous"
+192,96.0,0.047,0.066875,2,1,1.448721130779923e-129,"fd5,fd9,spectral","homogeneous,homogeneous,homogeneous"
+192,96.0,0.047,0.066875,3,1,1.1156104624443963e-129,"fd5,fd9,spectral","homogeneous,homogeneous,homogeneous"
+192,96.0,0.047,0.066875,4,1,1.2191442700962702e-129,"fd5,fd9,spectral","homogeneous,homogeneous,homogeneous"

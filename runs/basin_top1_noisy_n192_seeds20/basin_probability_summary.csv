@@ -1,0 +1,4 @@
+scheme,active_count,trials,active_fraction
+fd5,18,20,0.9
+fd9,19,20,0.95
+spectral,3,20,0.15
